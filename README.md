@@ -1,5 +1,5 @@
 # HB-Rec
-This repository contains the implementation of the model presented in the paper "Disentangling Users' Herd Behaviors and General Preferences: A Probabilistic Topic Model for Music Recommendation."
+This repository contains the implementation of the model presented in the paper "Herd or Heard? Disentangling Social Influence and Personal Taste in~Music~Listening with a Probabilistic Topic Model."
 
 Note: This repository is currently a work in progress. Some components may not be fully documented yet. Please check back later for updates.
 
