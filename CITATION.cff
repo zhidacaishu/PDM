@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the associated article.
+title: Herd or heard? Disentangling social influence and personal taste in music listening with a probabilistic topic model
+authors:
+  - family-names: Zhao
+    given-names: Hongyi
+  - family-names: Liu
+    given-names: Jiapeng
+  - family-names: Kadzinski
+    given-names: Milosz
+  - family-names: Huang
+    given-names: Jinnan
+  - family-names: Liao
+    given-names: Xiuwu
+journal: Omega
+volume: 144
+article-number: 103612
+year: 2026
+doi: 10.1016/j.omega.2026.103612
