@@ -2,7 +2,7 @@
 
 This repository contains the public implementation for the article:
 
-> Hongyi Zhao, Jiapeng Liu, Milosz Kadzinski, Jinnan Huang, and Xiuwu Liao. **Herd or heard? Disentangling social influence and personal taste in music listening with a probabilistic topic model.** *Omega*, Volume 144, Article 103612, 2026. https://doi.org/10.1016/j.omega.2026.103612
+> Hongyi Zha, Jiapeng Liu, Miłosz Kadziński, Jinnan Huang, and Xiuwu Liao. **Herd or heard? Disentangling social influence and personal taste in music listening with a probabilistic topic model.** *Omega*, Volume 144, Article 103612, 2026. https://doi.org/10.1016/j.omega.2026.103612
 
 The model is a probabilistic topic model for implicit music listening data. It separates each listening event into two latent sources: a popularity-driven herd effect and a personal-interest-driven taste effect.
 
@@ -101,9 +101,9 @@ metrics = model.evaluate(track_user_counts, recommendations)
 If this repository is useful for your research, please cite:
 
 ```bibtex
-@article{zhao2026herd,
+@article{zha2026herd,
   title = {Herd or heard? Disentangling social influence and personal taste in music listening with a probabilistic topic model},
-  author = {Zhao, Hongyi and Liu, Jiapeng and Kadzinski, Milosz and Huang, Jinnan and Liao, Xiuwu},
+  author = {Zha, Hongyi and Liu, Jiapeng and Kadziński, Miłosz and Huang, Jinnan and Liao, Xiuwu},
   journal = {Omega},
   volume = {144},
   pages = {103612},
